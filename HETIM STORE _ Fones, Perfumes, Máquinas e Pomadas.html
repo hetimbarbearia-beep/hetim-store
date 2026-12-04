@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)file:///C:/Users/maria/Downloads/index.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HETIM STORE | Fones, Perfumes, Máquinas e Pomadas</title>
+<meta name="description" content="HETIM STORE: fones de ouvido, perfumes, máquinas de cortar cabelo e pomadas modeladoras. Compre pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./HETIM STORE _ Fones, Perfumes, Máquinas e Pomadas_files/css2" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--bg2:#141414;--card:#1a1a1a;--line:#2a2a2a;--text:#f5f5f5;--muted:#a8a8a8;--gold:#c9a24a;--gold2:#e6c878;--white:#fff;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:auto}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif}
+section{padding:64px 0}
+.eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.title{font-size:clamp(1.6rem,4vw,2.3rem);margin:6px 0 8px}
+.sub{color:var(--muted);max-width:560px}
+.head{margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:1rem;border:1.5px solid var(--gold);cursor:pointer;transition:.2s;font-family:inherit}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;border-color:transparent}
+.btn-gold:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn-line{background:transparent;color:var(--gold2)}
+.btn-line:hover{background:var(--gold);color:#111}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px}
+.mono{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:700;color:var(--gold2)}
+.logo b{font-family:"Playfair Display",serif;letter-spacing:.14em;font-size:1.05rem}
+.logo b span{color:var(--gold)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--muted)}
+nav a:hover{color:var(--gold2)}
+.menu-btn{display:none;background:none;border:1.5px solid var(--line);color:var(--text);width:44px;height:44px;border-radius:10px;font-size:1.3rem;cursor:pointer}
+@media(max-width:760px){
+ .menu-btn{display:block}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}
+ nav li a{display:block;padding:16px 4%;font-size:1rem;border-top:1px solid var(--line)}
+}
+
+/* hero */
+.hero{padding:84px 0 72px;background:radial-gradient(ellipse at 80% 0%,rgba(201,162,74,.18),transparent 55%),var(--bg);border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.1;margin:12px 0 16px;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{color:var(--muted);max-width:520px;margin-bottom:28px;font-size:1.05rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.88rem}
+.trust span::before{content:"✦ ";color:var(--gold)}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;cursor:pointer;transition:.2s;text-align:left;color:inherit;font-family:inherit}
+.cat:hover{border-color:var(--gold);transform:translateY(-3px)}
+.cat .ic{font-size:1.8rem;margin-bottom:10px}
+.cat h3{font-size:1.2rem;margin-bottom:6px}
+.cat p{color:var(--muted);font-size:.88rem}
+
+/* toolbar */
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.search{flex:1 1 240px;min-height:48px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--text);padding:0 20px;font-size:1rem;font-family:inherit}
+.search:focus{outline:none;border-color:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-weight:500;font-family:inherit;font-size:.92rem}
+.chip.on,.chip:hover{border-color:var(--gold);color:var(--gold2)}
+.chip.on{background:rgba(201,162,74,.12)}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.p-body{padding:12px!important}.p-name{font-size:.95rem!important}.p-desc{display:none}.btn.buy{padding:0 10px;font-size:.88rem}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.card:hover{border-color:var(--gold)}
+.p-img{position:relative;aspect-ratio:1/1;background:#101010}
+.p-img img{width:100%;height:100%;object-fit:cover}
+.tags{position:absolute;top:10px;left:10px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--gold);color:#111}
+.tag.demo{background:#fff;color:#111}
+.tag.new{background:#111;color:var(--gold2);border:1px solid var(--gold)}
+.p-body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.p-cat{font-size:.72rem;color:var(--gold);letter-spacing:.12em;text-transform:uppercase}
+.p-name{font-size:1.05rem;font-weight:600}
+.p-desc{color:var(--muted);font-size:.88rem;flex:1}
+.price{margin:6px 0 8px;font-weight:700;font-size:1.15rem}
+.price s{color:var(--muted);font-weight:400;font-size:.9rem;margin-right:6px}
+.price small{color:var(--muted);font-weight:400;font-size:.88rem}
+.buy{width:100%}
+.empty{color:var(--muted);text-align:center;padding:40px 0;grid-column:1/-1}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+.about p{color:var(--muted);margin-bottom:14px}
+.pillars{display:grid;gap:12px}
+.pillar{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:16px 18px}
+.pillar b{display:block;margin-bottom:2px}
+.pillar span{color:var(--muted);font-size:.88rem}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rev{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:22px}
+.rev .stars{color:var(--gold);letter-spacing:3px;margin-bottom:8px}
+.rev p{font-size:.95rem;margin-bottom:12px}
+.rev small{color:var(--muted)}
+.note{margin-top:16px;font-size:.82rem;color:var(--muted)}
+
+/* footer */
+footer{background:#050505;border-top:1px solid var(--line);padding:48px 0 90px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+footer h4{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+footer p,footer a{color:var(--muted);font-size:.92rem;display:block;margin-bottom:8px}
+footer a:hover{color:var(--gold2)}
+.copy{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
+
+/* floating whatsapp */
+.wa{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--wa);color:#fff;border-radius:999px;height:58px;padding:0 22px 0 18px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.wa svg{width:28px;height:28px;fill:#fff}
+@media(max-width:560px){.wa span{display:none}.wa{width:60px;height:60px;padding:0;justify-content:center}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="file:///C:/Users/maria/Downloads/index.html#topo" class="logo" aria-label="HETIM STORE">
+   <div class="mono">H</div>
+   <b>HETIM <span>STORE</span></b>
+  </a>
+  <nav>
+   <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+   <ul id="menu">
+    <li><a href="file:///C:/Users/maria/Downloads/index.html#categorias">Categorias</a></li>
+    <li><a href="file:///C:/Users/maria/Downloads/index.html#produtos">Produtos</a></li>
+    <li><a href="file:///C:/Users/maria/Downloads/index.html#ofertas">Ofertas</a></li>
+    <li><a href="file:///C:/Users/maria/Downloads/index.html#sobre">Sobre</a></li>
+    <li><a href="file:///C:/Users/maria/Downloads/index.html#contato">Contato</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+ <div class="wrap">
+  <div class="eyebrow">Uma marca ligada à HETIM Barbearia</div>
+  <h1>Estilo e qualidade para o <em>homem moderno</em></h1>
+  <p>Fones, perfumes, máquinas de cortar cabelo e pomadas. Escolha seu produto e finalize a compra direto pelo WhatsApp.</p>
+  <div class="cta">
+   <a href="file:///C:/Users/maria/Downloads/index.html#produtos" class="btn btn-gold">Ver produtos</a>
+   <a href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HETIM%20STORE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn btn-line" data-wa-general="" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+  <div class="trust"><span>Atendimento direto</span><span>Compra em poucos cliques</span><span>Linha da HETIM Barbearia</span></div>
+ </div>
+</section>
+
+<section id="categorias">
+ <div class="wrap">
+  <div class="head"><div class="eyebrow">Categorias</div><h2 class="title">O que você procura?</h2></div>
+  <div class="cats" id="cats"><button class="cat" data-cat="fones"><div class="ic">🎧</div><h3>Fones de ouvido</h3><p>Fones Bluetooth e acessórios eletrônicos</p></button><button class="cat" data-cat="perfumes"><div class="ic">✨</div><h3>Perfumes</h3><p>Perfumes masculinos e fragrâncias variadas</p></button><button class="cat" data-cat="maquinas"><div class="ic">✂️</div><h3>Máquinas de cortar</h3><p>Máquinas profissionais e acessórios para barbeiros</p></button><button class="cat" data-cat="pomadas"><div class="ic">💈</div><h3>Pomadas modeladoras</h3><p>Modelar, finalizar e cuidar do cabelo</p></button></div>
+ </div>
+</section>
+
+<section id="produtos" class="alt">
+ <div class="wrap">
+  <div class="head"><div class="eyebrow">Vitrine</div><h2 class="title">Produtos em destaque</h2></div>
+  <div class="tools">
+   <input class="search" id="q" type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
+  </div>
+  <div class="chips" id="chips" style="margin-bottom:24px"><button class="chip on" data-cat="todos">Todos</button><button class="chip " data-cat="fones">Fones de ouvido</button><button class="chip " data-cat="perfumes">Perfumes</button><button class="chip " data-cat="maquinas">Máquinas de cortar</button><button class="chip " data-cat="pomadas">Pomadas modeladoras</button></div>
+  <div class="grid" id="grid"><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Fone Bluetooth"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Fones de ouvido</div>
+      <div class="p-name">Produto de exemplo — Fone Bluetooth</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Fone%20Bluetooth*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%A8%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Perfume masculino"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Perfumes</div>
+      <div class="p-name">Produto de exemplo — Perfume masculino</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Perfume%20masculino*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%82%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Máquina profissional"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag">Oferta</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Máquinas de cortar</div>
+      <div class="p-name">Produto de exemplo — Máquina profissional</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20M%C3%A1quina%20profissional*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%88%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Pomada modeladora"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Pomadas modeladoras</div>
+      <div class="p-name">Produto de exemplo — Pomada modeladora</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Pomada%20modeladora*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Acessório eletrônico"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag">Oferta</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Fones de ouvido</div>
+      <div class="p-name">Produto de exemplo — Acessório eletrônico</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Acess%C3%B3rio%20eletr%C3%B4nico*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%A8%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Fragrância"><div class="tags"><span class="tag demo">Exemplo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Perfumes</div>
+      <div class="p-name">Produto de exemplo — Fragrância</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Fragr%C3%A2ncia*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%82%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Acessório para barbeiro"><div class="tags"><span class="tag demo">Exemplo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Máquinas de cortar</div>
+      <div class="p-name">Produto de exemplo — Acessório para barbeiro</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Acess%C3%B3rio%20para%20barbeiro*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%88%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Cuidado masculino"><div class="tags"><span class="tag demo">Exemplo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Pomadas modeladoras</div>
+      <div class="p-name">Produto de exemplo — Cuidado masculino</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Cuidado%20masculino*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article></div>
+ </div>
+</section>
+
+<section id="ofertas">
+ <div class="wrap">
+  <div class="head"><div class="eyebrow">Ofertas e novidades</div><h2 class="title">Aproveite</h2></div>
+  <div class="grid" id="offers"><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Fone Bluetooth"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Fones de ouvido</div>
+      <div class="p-name">Produto de exemplo — Fone Bluetooth</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Fone%20Bluetooth*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Acessório eletrônico"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag">Oferta</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Fones de ouvido</div>
+      <div class="p-name">Produto de exemplo — Acessório eletrônico</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Acess%C3%B3rio%20eletr%C3%B4nico*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%A8%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Perfume masculino"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Perfumes</div>
+      <div class="p-name">Produto de exemplo — Perfume masculino</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Perfume%20masculino*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%E2%9C%82%EF%B8%8F%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Máquina profissional"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag">Oferta</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Máquinas de cortar</div>
+      <div class="p-name">Produto de exemplo — Máquina profissional</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20M%C3%A1quina%20profissional*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article><article class="card">
+    <div class="p-img"><img loading="lazy" src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231c1c1c%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230c0c0c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%2286%22%20fill%3D%22none%22%20stroke%3D%22%23c9a24a%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22224%22%20font-size%3D%2272%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%88%3C%2Ftext%3E%3Ctext%20x%3D%22200%22%20y%3D%22350%22%20font-size%3D%2215%22%20fill%3D%22%23c9a24a%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20letter-spacing%3D%223%22%3EFOTO%20DO%20PRODUTO%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Produto de exemplo — Pomada modeladora"><div class="tags"><span class="tag demo">Exemplo</span><span class="tag new">Novo</span></div></div>
+    <div class="p-body">
+      <div class="p-cat">Pomadas modeladoras</div>
+      <div class="p-name">Produto de exemplo — Pomada modeladora</div>
+      <div class="p-desc">Descrição curta do produto.</div>
+      <div class="price"><small>Consulte o preço</small></div>
+      <a class="btn btn-gold buy" href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Quero%20comprar%20na%20HETIM%20STORE%3A%0A*Produto%20de%20exemplo%20%E2%80%94%20Pomada%20modeladora*%0A%0APode%20me%20ajudar%3F" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article></div>
+ </div>
+</section>
+
+<section id="sobre" class="alt">
+ <div class="wrap about">
+  <div>
+   <div class="eyebrow">Sobre nós</div>
+   <h2 class="title">A HETIM STORE</h2>
+   <p>A HETIM STORE nasce da experiência da HETIM Barbearia, com identidade própria e foco em produtos de qualidade para o dia a dia.</p>
+   <p>Começamos com poucos itens e vamos ampliando o catálogo conforme a aceitação do público.</p>
+   <a href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HETIM%20STORE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn btn-gold" data-wa-general="" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
+  </div>
+  <div class="pillars">
+   <div class="pillar"><b>Compra simples</b><span>Escolha o produto e envie o pedido pelo WhatsApp.</span></div>
+   <div class="pillar"><b>Atendimento próximo</b><span>Conversa direta para tirar dúvidas antes de comprar.</span></div>
+   <div class="pillar"><b>Catálogo em crescimento</b><span>Novas categorias e produtos em breve.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="avaliacoes">
+ <div class="wrap">
+  <div class="head"><div class="eyebrow">Avaliações</div><h2 class="title">Quem comprou, recomenda</h2></div>
+  <div class="revs" id="revs"><div class="rev"><div class="stars">★★★★★</div><p>Espaço reservado para o depoimento real de um cliente.</p><small>— Nome do cliente (exemplo)</small></div><div class="rev"><div class="stars">★★★★★</div><p>Espaço reservado para o depoimento real de um cliente.</p><small>— Nome do cliente (exemplo)</small></div><div class="rev"><div class="stars">★★★★★</div><p>Espaço reservado para o depoimento real de um cliente.</p><small>— Nome do cliente (exemplo)</small></div></div>
+  <p class="note" id="revNote">Espaços demonstrativos. Substitua por avaliações reais na lista REVIEWS do código.</p>
+ </div>
+</section>
+</main>
+
+<footer id="contato">
+ <div class="wrap">
+  <div class="foot">
+   <div>
+    <a href="file:///C:/Users/maria/Downloads/index.html#topo" class="logo" style="margin-bottom:12px"><div class="mono">H</div><b>HETIM <span>STORE</span></b></a>
+    <p>Uma marca ligada à HETIM Barbearia.</p>
+   </div>
+   <div>
+    <h4>Contato</h4>
+    <a href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HETIM%20STORE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." data-wa-general="" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://instagram.com/SEU_PERFIL" id="igLink" target="_blank" rel="noopener">Instagram</a>
+    <p id="addr"></p>
+   </div>
+   <div>
+    <h4>Navegue</h4>
+    <a href="file:///C:/Users/maria/Downloads/index.html#categorias">Categorias</a>
+    <a href="file:///C:/Users/maria/Downloads/index.html#produtos">Produtos</a>
+    <a href="file:///C:/Users/maria/Downloads/index.html#ofertas">Ofertas</a>
+   </div>
+  </div>
+  <div class="copy">© <span id="yr">2026</span> HETIM STORE. Todos os direitos reservados.</div>
+ </div>
+</footer>
+
+<a href="https://wa.me/5585000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20HETIM%20STORE%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="wa" data-wa-general="" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener">
+ <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.3.6 4.4 1.7 6.3L3 29l7.2-1.9a12.700 12.700 0 0 0 5.800 1.400c7 0 12.700-5.700 12.700-12.700S23 3 16 3zm0 23.300c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.300 1.100 1.100-4.200-.3-.4a10.500 10.500 0 1 1 9.200 5.200zm5.800-7.900c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.6-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100.8.400 1.500.6 1.900.7.8.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"></path></svg>
+ <span>WhatsApp</span>
+</a>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO DA LOJA  —  EDITE APENAS ESTA ÁREA
+   ===================================================================== */
+const CONFIG = {
+  // Número com país + DDD, só dígitos. Ex.: 5585999999999  (SUBSTITUA!)
+  whatsapp: "5585000000000",
+  instagram: "https://instagram.com/SEU_PERFIL",   // SUBSTITUA
+  endereco: "",                                     // opcional (ex.: Fortaleza - CE)
+  moeda: "R$"
+};
+
+/* Para criar uma categoria nova: adicione um item aqui. */
+const CATEGORIES = [
+  { id: "fones",    nome: "Fones de ouvido",   icone: "🎧", desc: "Fones Bluetooth e acessórios eletrônicos" },
+  { id: "perfumes", nome: "Perfumes",          icone: "✨", desc: "Perfumes masculinos e fragrâncias variadas" },
+  { id: "maquinas", nome: "Máquinas de cortar", icone: "✂️", desc: "Máquinas profissionais e acessórios para barbeiros" },
+  { id: "pomadas",  nome: "Pomadas modeladoras", icone: "💈", desc: "Modelar, finalizar e cuidar do cabelo" }
+];
+
+/* Para adicionar um produto: copie um bloco e preencha.
+   - imagem: caminho/URL da foto (ex.: "img/fone1.jpg"). Vazio = imagem provisória.
+   - preco: número (ex.: 89.9). null = mostra "Consulte o preço".
+   - precoAntigo: opcional, mostra preço riscado (para ofertas).
+   - destaque: true = aparece na vitrine em primeiro lugar.
+   - oferta / novo: true = aparece na seção Ofertas e novidades.
+   - exemplo: true = mostra selo "Exemplo". REMOVA ao cadastrar produto real.
+   Para remover um produto: apague o bloco. */
+const PRODUCTS = [
+  { id: 1, categoria: "fones",    nome: "Produto de exemplo — Fone Bluetooth", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: true,  oferta: false, novo: true,  exemplo: true },
+  { id: 2, categoria: "fones",    nome: "Produto de exemplo — Acessório eletrônico", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: false, oferta: true,  novo: false, exemplo: true },
+  { id: 3, categoria: "perfumes", nome: "Produto de exemplo — Perfume masculino", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: true,  oferta: false, novo: true,  exemplo: true },
+  { id: 4, categoria: "perfumes", nome: "Produto de exemplo — Fragrância", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: false, oferta: false, novo: false, exemplo: true },
+  { id: 5, categoria: "maquinas", nome: "Produto de exemplo — Máquina profissional", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: true,  oferta: true,  novo: false, exemplo: true },
+  { id: 6, categoria: "maquinas", nome: "Produto de exemplo — Acessório para barbeiro", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: false, oferta: false, novo: false, exemplo: true },
+  { id: 7, categoria: "pomadas",  nome: "Produto de exemplo — Pomada modeladora", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: true,  oferta: false, novo: true,  exemplo: true },
+  { id: 8, categoria: "pomadas",  nome: "Produto de exemplo — Cuidado masculino", desc: "Descrição curta do produto.", preco: null, imagem: "", destaque: false, oferta: false, novo: false, exemplo: true }
+];
+
+/* Avaliações REAIS de clientes. Vazio = mostra espaços de exemplo.
+   Formato: { nome: "Nome", texto: "Depoimento", nota: 5 } */
+const REVIEWS = [];
+
+/* =====================================================================
+   CÓDIGO DA PÁGINA (não precisa editar)
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => CONFIG.moeda + " " + Number(n).toLocaleString("pt-BR", {minimumFractionDigits: 2});
+const catName = id => (CATEGORIES.find(c => c.id === id) || {}).nome || "";
+const waLink = msg => "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
+
+function placeholder(p) {
+  const cat = CATEGORIES.find(c => c.id === p.categoria) || {icone: "🛍️"};
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c1c1c"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient></defs><rect width="400" height="400" fill="url(#g)"/><circle cx="200" cy="200" r="86" fill="none" stroke="#c9a24a" stroke-width="2"/><text x="200" y="224" font-size="72" text-anchor="middle">${cat.icone}</text><text x="200" y="350" font-size="15" fill="#c9a24a" text-anchor="middle" font-family="sans-serif" letter-spacing="3">FOTO DO PRODUTO</text></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+
+function card(p) {
+  const msg = `Olá! Quero comprar na HETIM STORE:\n*${p.nome}*` + (p.preco != null ? `\nValor: ${money(p.preco)}` : "") + `\n\nPode me ajudar?`;
+  const price = p.preco != null
+    ? `<div class="price">${p.precoAntigo ? `<s>${money(p.precoAntigo)}</s>` : ""}${money(p.preco)}</div>`
+    : `<div class="price"><small>Consulte o preço</small></div>`;
+  const tags = [p.exemplo ? '<span class="tag demo">Exemplo</span>' : "", p.oferta ? '<span class="tag">Oferta</span>' : "", p.novo ? '<span class="tag new">Novo</span>' : ""].join("");
+  return `<article class="card">
+    <div class="p-img"><img loading="lazy" src="${p.imagem ? esc(p.imagem) : placeholder(p)}" alt="${esc(p.nome)}"><div class="tags">${tags}</div></div>
+    <div class="p-body">
+      <div class="p-cat">${esc(catName(p.categoria))}</div>
+      <div class="p-name">${esc(p.nome)}</div>
+      <div class="p-desc">${esc(p.desc || "")}</div>
+      ${price}
+      <a class="btn btn-gold buy" href="${waLink(msg)}" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </article>`;
+}
+
+let state = { cat: "todos", q: "" };
+
+function renderCats() {
+  $("#cats").innerHTML = CATEGORIES.map(c => `<button class="cat" data-cat="${c.id}"><div class="ic">${c.icone}</div><h3>${esc(c.nome)}</h3><p>${esc(c.desc)}</p></button>`).join("");
+  $("#chips").innerHTML = [{id: "todos", nome: "Todos"}, ...CATEGORIES].map(c => `<button class="chip ${state.cat === c.id ? "on" : ""}" data-cat="${c.id}">${esc(c.nome)}</button>`).join("");
+}
+
+function renderGrid() {
+  const q = state.q.trim().toLowerCase();
+  const list = PRODUCTS
+    .filter(p => (state.cat === "todos" || p.categoria === state.cat))
+    .filter(p => !q || (p.nome + " " + (p.desc || "") + " " + catName(p.categoria)).toLowerCase().includes(q))
+    .sort((a, b) => (b.destaque ? 1 : 0) - (a.destaque ? 1 : 0));
+  $("#grid").innerHTML = list.length ? list.map(card).join("") : '<div class="empty">Nenhum produto encontrado. Chame no WhatsApp e procuramos para você.</div>';
+}
+
+function renderOffers() {
+  const list = PRODUCTS.filter(p => p.oferta || p.novo);
+  if (!list.length) { $("#ofertas").style.display = "none"; return; }
+  $("#offers").innerHTML = list.map(card).join("");
+}
+
+function renderReviews() {
+  if (REVIEWS.length) {
+    $("#revs").innerHTML = REVIEWS.map(r => `<div class="rev" style="border-style:solid"><div class="stars">${"★".repeat(r.nota || 5)}</div><p>${esc(r.texto)}</p><small>— ${esc(r.nome)}</small></div>`).join("");
+  } else {
+    $("#revs").innerHTML = [1, 2, 3].map(() => `<div class="rev"><div class="stars">★★★★★</div><p>Espaço reservado para o depoimento real de um cliente.</p><small>— Nome do cliente (exemplo)</small></div>`).join("");
+    $("#revNote").textContent = "Espaços demonstrativos. Substitua por avaliações reais na lista REVIEWS do código.";
+  }
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-cat]");
+  if (b) {
+    state.cat = b.dataset.cat; renderCats(); renderGrid();
+    if (b.classList.contains("cat")) $("#produtos").scrollIntoView({behavior: "smooth"});
+  }
+});
+$("#q").addEventListener("input", e => { state.q = e.target.value; renderGrid(); });
+$("#menuBtn").addEventListener("click", () => $("#menu").classList.toggle("open"));
+$("#menu").addEventListener("click", () => $("#menu").classList.remove("open"));
+
+document.querySelectorAll("[data-wa-general]").forEach(a => {
+  a.href = waLink("Olá! Vim pelo site da HETIM STORE e gostaria de mais informações.");
+  a.target = "_blank"; a.rel = "noopener";
+});
+$("#igLink").href = CONFIG.instagram;
+$("#addr").textContent = CONFIG.endereco;
+$("#yr").textContent = new Date().getFullYear();
+
+renderCats(); renderGrid(); renderOffers(); renderReviews();
+</script>
+
+
+</body></html>
