@@ -1,0 +1,143 @@
+{
+ "CONFIG": {
+  "whatsapp": "5585000000000",
+  "instagram": "https://instagram.com/SEU_PERFIL",
+  "endereco": "",
+  "moeda": "R$",
+  "pagamento": "",
+  "entrega": ""
+ },
+ "CATEGORIES": [
+  {
+   "id": "fones",
+   "nome": "Fones de ouvido",
+   "icone": "🎧",
+   "desc": "Fones Bluetooth e acessórios eletrônicos"
+  },
+  {
+   "id": "perfumes",
+   "nome": "Perfumes",
+   "icone": "✨",
+   "desc": "Perfumes masculinos e fragrâncias variadas"
+  },
+  {
+   "id": "maquinas",
+   "nome": "Máquinas de cortar",
+   "icone": "✂️",
+   "desc": "Máquinas profissionais e acessórios para barbeiros"
+  },
+  {
+   "id": "pomadas",
+   "nome": "Pomadas modeladoras",
+   "icone": "💈",
+   "desc": "Modelar, finalizar e cuidar do cabelo"
+  }
+ ],
+ "PRODUCTS": [
+  {
+   "id": 1,
+   "categoria": "fones",
+   "nome": "Produto de exemplo — Fone Bluetooth",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": true,
+   "oferta": false,
+   "novo": true,
+   "exemplo": true
+  },
+  {
+   "id": 2,
+   "categoria": "fones",
+   "nome": "Produto de exemplo — Acessório eletrônico",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": false,
+   "oferta": true,
+   "novo": false,
+   "exemplo": true
+  },
+  {
+   "id": 3,
+   "categoria": "perfumes",
+   "nome": "Produto de exemplo — Perfume masculino",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": true,
+   "oferta": false,
+   "novo": true,
+   "exemplo": true
+  },
+  {
+   "id": 4,
+   "categoria": "perfumes",
+   "nome": "Produto de exemplo — Fragrância",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": false,
+   "oferta": false,
+   "novo": false,
+   "exemplo": true
+  },
+  {
+   "id": 5,
+   "categoria": "maquinas",
+   "nome": "Produto de exemplo — Máquina profissional",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": true,
+   "oferta": true,
+   "novo": false,
+   "exemplo": true
+  },
+  {
+   "id": 6,
+   "categoria": "maquinas",
+   "nome": "Produto de exemplo — Acessório para barbeiro",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": false,
+   "oferta": false,
+   "novo": false,
+   "exemplo": true
+  },
+  {
+   "id": 7,
+   "categoria": "pomadas",
+   "nome": "Produto de exemplo — Pomada modeladora",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": true,
+   "oferta": false,
+   "novo": true,
+   "exemplo": true
+  },
+  {
+   "id": 8,
+   "categoria": "pomadas",
+   "nome": "Produto de exemplo — Cuidado masculino",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
+   "destaque": false,
+   "oferta": false,
+   "novo": false,
+   "exemplo": true
+  }
+ ],
+ "REVIEWS": []
+}

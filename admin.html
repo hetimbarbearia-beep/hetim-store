@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Painel | HETIM STORE</title>
+<style>
+:root{--bg:#0b0b0b;--card:#1a1a1a;--line:#2a2a2a;--text:#f5f5f5;--muted:#a8a8a8;--gold:#c9a24a;--gold2:#e6c878}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.w{width:min(760px,94%);margin:0 auto;padding:20px 0 90px}h1,h2,h3{font-family:Georgia,serif}h3{color:var(--gold2);margin:26px 0 10px}
+.btn{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--gold);background:transparent;color:var(--gold2);font-weight:600;font-size:.95rem;cursor:pointer}
+.g{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111;border-color:transparent}
+.ai{width:100%;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:#0f0f0f;color:var(--text);padding:0 12px;font-size:1rem}
+label{display:grid;gap:4px;font-size:.82rem;color:var(--muted)}.af{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}summary{padding:14px 16px;cursor:pointer;font-weight:600}details .af{padding:0 16px 16px}
+.ack{display:inline-flex;grid-auto-flow:column;align-items:center;gap:6px;margin-right:14px;color:var(--text);font-size:.9rem}
+.row{display:grid;grid-template-columns:70px 1fr;gap:8px;margin-bottom:8px;background:var(--card);padding:12px;border-radius:12px;border:1px solid var(--line)}.full{grid-column:1/-1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
+.msg{color:var(--gold2);min-height:1.5em;font-size:.92rem;margin:8px 0}.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+small{color:var(--muted)}
+</style></head><body><div class="w">
+<div id="login" class="box"><h1>Painel HETIM STORE</h1>
+<p style="color:var(--muted);margin:8px 0 16px">Entre com os dados do seu GitHub para editar a loja.</p>
+<div class="af">
+<label>Repositório (usuario/nome-do-repositorio)<input class="ai" id="repo" placeholder="meuusuario/hetim-store"></label>
+<label>Token de acesso do GitHub<input class="ai" id="tok" type="password" placeholder="github_pat_..."></label>
+<label>Branch<input class="ai" id="br" value="main"></label>
+<button class="btn g" id="enter">Entrar</button>
+<small>O token fica salvo só neste aparelho. Veja no guia como criar um token com acesso apenas a este repositório.</small>
+</div><p class="msg" id="lmsg"></p></div>
+<div id="app" hidden></div></div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cfg=JSON.parse(localStorage.getItem("hs_cfg")||"{}"),D=null,sha=null,msg="",armed="",dirty=false;const open=new Set();
+$("#repo").value=cfg.repo||"";$("#tok").value=cfg.token||"";$("#br").value=cfg.branch||"main";
+const H=()=>({Authorization:"Bearer "+cfg.token,Accept:"application/vnd.github+json"});
+const API=p=>`https://api.github.com/repos/${cfg.repo}/contents/${p}`;
+async function getF(p){const r=await fetch(API(p)+`?ref=${cfg.branch}&t=${Date.now()}`,{headers:H()});if(!r.ok)throw new Error("Erro "+r.status+" ao ler. Confira repositório, token e branch.");return r.json()}
+async function putF(p,b64,m,sh){const r=await fetch(API(p),{method:"PUT",headers:H(),body:JSON.stringify({message:m,content:b64,branch:cfg.branch,...(sh?{sha:sh}:{})})});const j=await r.json();if(!r.ok)throw new Error("Erro "+r.status+": "+(j.message||""));return j}
+const enc=t=>btoa(unescape(encodeURIComponent(t)));const dec=b=>decodeURIComponent(escape(atob(b.replace(/\n/g,""))));
+async function load(){const j=await getF("loja.json");sha=j.sha;D=JSON.parse(dec(j.content));D.REVIEWS=D.REVIEWS||[];$("#login").hidden=true;$("#app").hidden=false;draw()}
+$("#enter").onclick=async()=>{cfg={repo:$("#repo").value.trim(),token:$("#tok").value.trim(),branch:$("#br").value.trim()||"main"};$("#lmsg").textContent="Entrando...";
+ try{await load();localStorage.setItem("hs_cfg",JSON.stringify(cfg))}catch(e){$("#lmsg").textContent=e.message}};
+if(cfg.repo&&cfg.token)load().catch(()=>{});
+const inp=(t,i,k,v,ty="text")=>`<input class="ai" data-t="${t}" data-i="${i}" data-k="${k}" type="${ty}" ${ty=="number"?'step="0.01" min="0" inputmode="decimal"':''} value="${esc(v)}">`;
+const chk=(i,k,l)=>`<label class="ack"><input type="checkbox" data-t="p" data-i="${i}" data-k="${k}" ${D.PRODUCTS[i][k]?"checked":""}> ${l}</label>`;
+const del=(a,i,l)=>`<button class="btn" data-a="${a}" data-i="${i}">${armed===a+i?"Clique de novo para confirmar":l}</button>`;
+function draw(){const C=D.CONFIG;$("#app").innerHTML=`
+<div class="top"><h2>Gerenciar loja</h2><div><button class="btn g" data-a="save">Salvar</button> <button class="btn" data-a="out">Sair</button></div></div>
+<p class="msg">${esc(msg)}</p><h3>Produtos</h3>
+${D.PRODUCTS.map((p,i)=>`<details data-id="${p.id}" ${open.has(String(p.id))?"open":""}><summary>${esc(p.nome||"(sem nome)")}${p.exemplo?" · exemplo":""}</summary><div class="af">
+<label>Nome${inp("p",i,"nome",p.nome)}</label>
+<label>Categoria<select class="ai" data-t="p" data-i="${i}" data-k="categoria">${D.CATEGORIES.map(c=>`<option value="${esc(c.id)}" ${c.id==p.categoria?"selected":""}>${esc(c.nome)}</option>`).join("")}</select></label>
+<label>Descrição curta${inp("p",i,"desc",p.desc)}</label>
+<label>Preço (vazio = "Consulte o preço")${inp("p",i,"preco",p.preco,"number")}</label>
+<label>Preço antigo (opcional, para ofertas)${inp("p",i,"precoAntigo",p.precoAntigo,"number")}</label>
+<label>Foto: ${p.imagem?esc(p.imagem):"sem foto"}<input type="file" accept="image/*" data-up="${i}"></label>
+<div>${chk(i,"destaque","Destaque / mais vendido")}${chk(i,"oferta","Oferta")}${chk(i,"novo","Novidade")}${chk(i,"exemplo","É só exemplo (mostra selo)")}</div>
+${del("delp",i,"Remover produto")}</div></details>`).join("")}
+<button class="btn" data-a="addp">＋ Novo produto</button><h3>Categorias</h3>
+${D.CATEGORIES.map((c,i)=>`<div class="row"><label>Ícone${inp("c",i,"icone",c.icone)}</label><label>Nome${inp("c",i,"nome",c.nome)}</label><label class="full">Descrição${inp("c",i,"desc",c.desc)}</label><div class="full">${del("delc",i,"Remover categoria")}</div></div>`).join("")}
+<button class="btn" data-a="addc">＋ Nova categoria</button><h3>Dados da loja</h3><div class="af">
+<label>WhatsApp (país + DDD + número, só dígitos)${inp("s",0,"whatsapp",C.whatsapp)}</label>
+<label>Link do Instagram${inp("s",0,"instagram",C.instagram)}</label>
+<label>Endereço / cidade (opcional)${inp("s",0,"endereco",C.endereco)}</label>
+<label>Formas de pagamento${inp("s",0,"pagamento",C.pagamento)}</label>
+<label>Entrega${inp("s",0,"entrega",C.entrega)}</label></div>
+<h3>Avaliações reais de clientes</h3>
+${D.REVIEWS.map((r,i)=>`<div class="row"><label>Nota${inp("r",i,"nota",r.nota,"number")}</label><label>Nome${inp("r",i,"nome",r.nome)}</label><label class="full">Depoimento${inp("r",i,"texto",r.texto)}</label><div class="full">${del("delr",i,"Remover avaliação")}</div></div>`).join("")}
+<button class="btn" data-a="addr">＋ Nova avaliação</button>`}
+const A=$("#app");
+const setV=e=>{const t=e.target,d=t.dataset;if(!d.t)return;dirty=true;const v=t.type=="checkbox"?t.checked:t.type=="number"?(t.value===""?null:parseFloat(t.value)):t.value;
+ (d.t=="p"?D.PRODUCTS[d.i]:d.t=="c"?D.CATEGORIES[d.i]:d.t=="r"?D.REVIEWS[d.i]:D.CONFIG)[d.k]=v};
+A.addEventListener("input",setV);
+A.addEventListener("change",async e=>{setV(e);const t=e.target;if(t.dataset.up===undefined||!t.files[0])return;
+ msg="Enviando foto...";draw();
+ try{const b=await resize(t.files[0]);const path="img/"+Date.now()+".jpg";await putF(path,b,"Foto de produto");D.PRODUCTS[t.dataset.up].imagem=path;dirty=true;msg="Foto enviada. Clique em Salvar para concluir."}
+ catch(x){msg=x.message}draw()});
+A.addEventListener("toggle",e=>{const id=e.target.dataset&&e.target.dataset.id;if(id)e.target.open?open.add(id):open.delete(id)},true);
+function resize(f){return new Promise((ok,no)=>{const im=new Image();im.onload=()=>{const m=900,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);ok(c.toDataURL("image/jpeg",.82).split(",")[1])};im.onerror=()=>no(new Error("Imagem inválida"));im.src=URL.createObjectURL(f)})}
+A.addEventListener("click",async e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,i=+b.dataset.i;
+ if(a=="out"){localStorage.removeItem("hs_cfg");location.reload();return}
+ if(a=="addp"){const id=Date.now();D.PRODUCTS.unshift({id,categoria:D.CATEGORIES[0]?D.CATEGORIES[0].id:"",nome:"Novo produto",desc:"",preco:null,precoAntigo:null,imagem:"",destaque:false,oferta:false,novo:true,exemplo:false});open.add(String(id));dirty=true}
+ else if(a=="addc"){D.CATEGORIES.push({id:"cat"+Date.now(),nome:"Nova categoria",icone:"🛍️",desc:""});dirty=true}
+ else if(a=="addr"){D.REVIEWS.push({nome:"",texto:"",nota:5});dirty=true}
+ else if(a=="delp"||a=="delc"||a=="delr"){if(armed!==a+i){armed=a+i;draw();return}armed="";dirty=true;
+  if(a=="delp")D.PRODUCTS.splice(i,1);else if(a=="delr")D.REVIEWS.splice(i,1);
+  else if(D.PRODUCTS.some(p=>p.categoria===D.CATEGORIES[i].id))msg="Mude ou remova os produtos desta categoria antes.";else D.CATEGORIES.splice(i,1)}
+ else if(a=="save"){msg="Salvando...";draw();
+  try{const j=await putF("loja.json",enc(JSON.stringify(D,null,1)),"Atualização da loja",sha);sha=j.content.sha;dirty=false;msg="Salvo! O site público atualiza em cerca de 1 minuto."}
+  catch(x){msg=x.message}draw();return}
+ draw()});
+addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+</script></body></html>
