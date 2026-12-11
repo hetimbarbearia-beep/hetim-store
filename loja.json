@@ -1,11 +1,24 @@
 {
  "CONFIG": {
-  "whatsapp": "5585981940737",
+  "whatsapp": "5585000000000",
   "instagram": "https://instagram.com/SEU_PERFIL",
-  "endereco": "rua vitoria n: 90 planalto pici ",
+  "endereco": "",
   "moeda": "R$",
-  "pagamento": "pix dinheiro cartao ",
-  "entrega": "a conbinar "
+  "pagamento": "",
+  "entrega": "",
+  "nomeLoja": "HETIM STORE",
+  "tituloPagina": "HETIM STORE | Fones, Perfumes, Máquinas e Pomadas",
+  "heroEyebrow": "Uma marca ligada à HETIM Barbearia",
+  "heroTitulo": "Estilo e qualidade para o",
+  "heroDestaque": "homem moderno",
+  "heroTexto": "Fones, perfumes, máquinas de cortar cabelo e pomadas. Escolha seu produto e finalize a compra direto pelo WhatsApp.",
+  "heroImagem": "",
+  "heroEscurecer": 65,
+  "corFundo": "#0b0b0b",
+  "corDestaque": "#c9a24a",
+  "corTexto": "#f5f5f5",
+  "fonteTitulo": "Playfair Display",
+  "fonteTexto": "Inter"
  },
  "CATEGORIES": [
   {
@@ -90,10 +103,10 @@
    "id": 5,
    "categoria": "maquinas",
    "nome": "Produto de exemplo — Máquina profissional",
-   "desc": "Kemei 2209 proficional ",
-   "preco": 119.99,
-   "precoAntigo": 140,
-   "imagem": "img/1796696587663.jpg",
+   "desc": "Descrição curta do produto.",
+   "preco": null,
+   "precoAntigo": null,
+   "imagem": "",
    "destaque": true,
    "oferta": true,
    "novo": false,
