@@ -1,24 +1,24 @@
 {
  "CONFIG": {
-  "whatsapp": "5585000000000",
-  "instagram": "https://instagram.com/SEU_PERFIL",
-  "endereco": "",
-  "moeda": "R$",
-  "pagamento": "",
-  "entrega": "",
   "nomeLoja": "HETIM STORE",
   "tituloPagina": "HETIM STORE | Fones, Perfumes, Máquinas e Pomadas",
   "heroEyebrow": "Uma marca ligada à HETIM Barbearia",
   "heroTitulo": "Estilo e qualidade para o",
   "heroDestaque": "homem moderno",
   "heroTexto": "Fones, perfumes, máquinas de cortar cabelo e pomadas. Escolha seu produto e finalize a compra direto pelo WhatsApp.",
-  "heroImagem": "",
+  "heroImagem": "img/capa-1796999867751.jpg",
   "heroEscurecer": 65,
   "corFundo": "#0b0b0b",
   "corDestaque": "#c9a24a",
   "corTexto": "#f5f5f5",
   "fonteTitulo": "Playfair Display",
-  "fonteTexto": "Inter"
+  "fonteTexto": "Inter",
+  "whatsapp": "5585000000000",
+  "instagram": "https://instagram.com/SEU_PERFIL",
+  "endereco": "",
+  "moeda": "R$",
+  "pagamento": "",
+  "entrega": ""
  },
  "CATEGORIES": [
   {
